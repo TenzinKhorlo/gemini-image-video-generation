@@ -1,0 +1,4 @@
+#!/bin/sh
+# Wrapper so the harness runs from anywhere with the project venv.
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+exec "$DIR/.venv/bin/python" "$DIR/cli.py" "$@"

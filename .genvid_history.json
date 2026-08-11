@@ -1,0 +1,41 @@
+[
+  {
+    "at": "2026-08-11T21:09:02",
+    "prompt": "A cinematic sunset over the ocean!",
+    "model": "veo-3.1-generate-preview",
+    "paths": [
+      "/tmp/genvid-test/20260811-210902-a-cinematic-sunset-over-the-ocean.mp4"
+    ],
+    "uris": [
+      "files/vid_abc"
+    ],
+    "operation": "operations/xyz",
+    "elapsed": 0.01
+  },
+  {
+    "at": "2026-08-11T21:09:02",
+    "prompt": "pan",
+    "model": "veo-3.1-generate-preview",
+    "paths": [
+      "/tmp/genvid-test/20260811-210902-pan.mp4"
+    ],
+    "uris": [
+      "files/vid_abc"
+    ],
+    "operation": "operations/xyz",
+    "elapsed": 0.01
+  },
+  {
+    "at": "2026-08-11T21:09:02",
+    "prompt": "keep going",
+    "model": "veo-3.1-generate-preview",
+    "paths": [
+      "/tmp/genvid-test/20260811-210902-keep-going.mp4"
+    ],
+    "uris": [
+      "files/vid_abc"
+    ],
+    "operation": "operations/xyz",
+    "elapsed": 0.01
+  }
+]
